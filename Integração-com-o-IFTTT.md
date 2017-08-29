@@ -20,8 +20,8 @@ O exemplo [lista_profs04.py](https://github.com/lidimayra/raspagem-de-dados-fate
 17. O campo `URL` contém um endereço no seguinte formato: `https://maker.ifttt.com/use/cJa2NEu5DC2z0lVdVNvgRO`. O final desta url corresponde a chave. No caso deste exemplo seria `cJa2NEu5DC2z0lVdVNvgRO`.
 
 18. Abra o arquivo [lista_profs04.py](https://github.com/lidimayra/raspagem-de-dados-fatec/blob/master/lista_profs04.py)
-19. Na [linha 30](https://github.com/lidimayra/raspagem-de-dados-fatec/blob/master/lista_profs04.py#L30) substitua a string `nome_do_evento` pelo nome definido no passo 7.
-20. Na [linha 31](https://github.com/lidimayra/raspagem-de-dados-fatec/blob/master/lista_profs04.py#L31) substitua a string `chave_webhook` pela chave encontrada no passo 17.
+19. Na [linha 30](https://github.com/lidimayra/raspagem-de-dados-fatec/blob/master/lista_profs04.py#L30) substitua a string `'nome_do_evento'` pelo nome definido no passo 7.
+20. Na [linha 31](https://github.com/lidimayra/raspagem-de-dados-fatec/blob/master/lista_profs04.py#L31) substitua a string `'chave_webhook'` pela chave encontrada no passo 17.
 
 21. Execute o script chamando `python lista_profs04.py nome-do-professor` a partir do terminal de comando.
  
